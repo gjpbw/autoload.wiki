@@ -7,19 +7,19 @@
 parent - указывается uri, а не код
 При isfolder=1, uri будет иметь на конце символ /, при отсутствии его в файле modx.json
 Пример файла:
-{
-`  "category": "demo1-autoload",`
-  `"core_path": "{core_path}vendor/demo1/autoload/",`
-  `"install": {`
-    `"resources": {`
-      `"demo/": {`
-        `"template" : 0,`
-        `"pagetitle": "demo",`
-        `"published": "0",`
-        `"hidemenu": "1",`
-        `"isfolder": "1",`
-        `"alias": "demo"`
-      `},`
+{  
+`  "category": "demo1-autoload",`  
+  `"core_path": "{core_path}vendor/demo1/autoload/",`  
+  `"install": {`  
+    `"resources": {`  
+      `"demo/": {`  
+        `"template" : 0,`  
+        `"pagetitle": "demo",`  
+        `"published": "0",`  
+        `"hidemenu": "1",`  
+        `"isfolder": "1",`  
+        `"alias": "demo"`  
+      `},`  
       `"demo/demo-finc": {`
         `"parent": "demo",`
         `"pagetitle": "demo-finc",`
